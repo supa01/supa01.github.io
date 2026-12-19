@@ -4,6 +4,9 @@ My portfolio, live at **https://supa01.github.io**.
 
 Plain HTML, CSS and JavaScript: no build step. Edit `index.html`, push, and GitHub Pages updates in a minute or so.
 
+When you change `style.css` or `main.js`, bump the `?v=` number on their links in `index.html`.
+Browsers keep those files for 10 minutes, and without a new number they mix the new page with the old files.
+
 - `index.html`: the page and all its text
 - `style.css`: the look
 - `main.js`: the Offend chat replay at the top, and the live Discord cards
