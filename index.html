@@ -3,294 +3,208 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>supa — plugins, scripts &amp; extensions</title>
-<meta name="description" content="supa01: Luau scripter since 2022, now making Minecraft server plugins and browser extensions. Maker of Offend and Kerosene.">
-<meta name="theme-color" content="#121212">
-<meta property="og:title" content="supa — plugins, scripts & extensions">
-<meta property="og:description" content="Luau since 2022. Maker of Offend (Minecraft moderation) and Kerosene (Octane extension).">
+<title>supa01</title>
+<meta name="description" content="supa. been in roblox studio since 2022, makes minecraft plugins and browser extensions. offend + kerosene.">
+<meta name="theme-color" content="#151515">
+<meta property="og:title" content="supa01">
+<meta property="og:description" content="been in roblox studio since 2022. makes offend (minecraft moderation) and kerosene (octane extension).">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://supa01.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ============================================================ nav -->
-<header class="nav">
-  <a class="brand" href="#top"><span class="brand-mark">s</span>supa</a>
-  <nav>
-    <a href="#work">Projects</a>
-    <a href="#licences">Licences</a>
-    <a href="#why">Why me</a>
-    <a href="#path">Path</a>
-  </nav>
-  <a class="pill red" href="#contact">Let's talk</a>
-</header>
+<div class="studio">
 
-<main id="top">
+  <!-- ====================================================== top bar -->
+  <header class="ribbon">
+    <div class="file">supa01.rbxl<span> — studio</span></div>
+    <nav class="tabs" aria-label="pages">
+      <a href="#supa" data-go="supa">supa</a>
+      <a href="#offend" data-go="offend">offend</a>
+      <a href="#kerosene" data-go="kerosene">kerosene</a>
+      <a href="#contact" data-go="contact">contact</a>
+    </nav>
+    <a class="play" href="https://discord.com/users/1550231504309719190" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> dm me</a>
+  </header>
 
-<!-- ============================================================ hero -->
-<section class="hero">
-  <div class="tiles hero-tiles" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1><b>Building tools</b> for <b>games</b> and the people who <b>run</b> them</h1>
-      <p>Luau scripter since 2022, now making Minecraft server plugins in Java and browser
-        extensions in JavaScript. Small tools, finished properly.</p>
-      <div class="hero-actions">
-        <a class="pill white" href="#contact">Let's talk</a>
-        <a class="pill" href="#work">See my work <span aria-hidden="true">↓</span></a>
+  <!-- ====================================================== explorer -->
+  <aside class="explorer" aria-label="explorer">
+    <p class="panel-title">Explorer</p>
+    <ul class="tree">
+      <li class="folder"><span class="row static"><i class="ic ic-world"></i>Workspace</span>
+        <ul>
+          <li><a class="row" href="#supa" data-go="supa"><i class="ic ic-player"></i>supa</a></li>
+          <li><a class="row" href="#offend" data-go="offend"><i class="ic ic-script"></i>Offend</a>
+            <ul>
+              <li><a class="row" href="#offend-prices" data-go="offend" data-jump="prices"><i class="ic ic-module"></i>licences</a></li>
+            </ul>
+          </li>
+          <li><a class="row" href="#kerosene" data-go="kerosene"><i class="ic ic-local"></i>Kerosene</a></li>
+        </ul>
+      </li>
+      <li class="folder"><span class="row static"><i class="ic ic-storage"></i>ReplicatedStorage</span>
+        <ul>
+          <li><a class="row" href="#contact" data-go="contact"><i class="ic ic-remote"></i>Contact</a></li>
+        </ul>
+      </li>
+      <li class="folder dim"><span class="row static"><i class="ic ic-storage"></i>ServerStorage</span>
+        <ul>
+          <li><span class="row static locked" title="not public"><i class="ic ic-script"></i>(other stuff)</span></li>
+        </ul>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- ====================================================== viewport -->
+  <main class="viewport" id="viewport" tabindex="-1">
+
+    <!-- supa -->
+    <section class="view" data-view="supa" aria-labelledby="h-supa">
+      <div class="sheet">
+        <h1 id="h-supa">hi, i'm supa</h1>
+        <p>i opened roblox studio for the first time in 2022. i was 10.</p>
+        <p>luau was the first language i actually learned, and i've been writing it since. making stuff
+          for my own games slowly turned into making stuff other people install, which is how i ended up
+          writing minecraft plugins in java too.</p>
+        <p>right now there's two things of mine out there:</p>
+        <ul class="plain">
+          <li><a href="#offend" data-go="offend">offend</a>: a moderation plugin for minecraft servers. it's paid</li>
+          <li><a href="#kerosene" data-go="kerosene">kerosene</a>: a browser extension for octane. it's free</li>
+        </ul>
+        <p>if you run a server, want offend, or just want to talk, <a href="#contact" data-go="contact">dm me on discord</a>.</p>
+
+        <div class="langs" aria-label="what i write">
+          <span><b>luau</b> since 2022</span>
+          <span><b>java</b> paper plugins</span>
+          <span><b>javascript</b> extensions</span>
+          <span><b>cloudflare workers</b> the backend bits</span>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Offend replayed in Minecraft chat. Every line is a real Offend message. -->
-    <figure class="mc" aria-label="Offend running in Minecraft chat">
-      <div class="mc-bar"><span></span><span></span><span></span><b>offend · test server</b></div>
-      <div class="mc-chat" id="mc-chat"></div>
-      <div class="mc-input"><span id="mc-input"></span><i class="caret"></i></div>
-    </figure>
-  </div>
-</section>
+    <!-- offend -->
+    <section class="view" data-view="offend" aria-labelledby="h-offend" hidden>
+      <div class="sheet wide">
+        <h1 id="h-offend">offend</h1>
+        <p class="sub">a moderation plugin for paper minecraft servers</p>
 
-<!-- ============================================================ stack strip -->
-<div class="strip" aria-label="What I work with">
-  <div class="strip-track">
-    <span>Luau</span><span>Roblox Studio</span><span>Java</span><span>Paper API</span>
-    <span>JavaScript</span><span>Chrome &amp; Firefox</span><span>Cloudflare Workers</span>
-    <span class="dup" aria-hidden="true">Luau</span><span class="dup" aria-hidden="true">Roblox Studio</span><span class="dup" aria-hidden="true">Java</span><span class="dup" aria-hidden="true">Paper API</span>
-    <span class="dup" aria-hidden="true">JavaScript</span><span class="dup" aria-hidden="true">Chrome &amp; Firefox</span><span class="dup" aria-hidden="true">Cloudflare Workers</span>
-  </div>
-</div>
+        <figure class="mc" aria-label="offend in minecraft chat">
+          <div class="mc-chat" id="mc-chat"></div>
+          <div class="mc-input"><span id="mc-input"></span><i class="caret"></i></div>
+          <figcaption>real messages from the plugin, replayed</figcaption>
+        </figure>
 
-<!-- ============================================================ work -->
-<section id="work" class="wrap section">
-  <div class="section-head">
-    <div>
-      <p class="eyebrow">Work</p>
-      <h2>Featured projects</h2>
-    </div>
-    <a class="pill small" href="https://github.com/supa01" target="_blank" rel="noopener">All on GitHub <span aria-hidden="true">↗</span></a>
-  </div>
+        <p>you type <code>/offend &lt;name&gt;</code> and get one menu with everything in it: punish, warn,
+          history, notes, alts, their inventory, freeze, teleport. no remembering 40 commands.</p>
+        <p>you set up presets once. say <i>spam</i> is a warning, then a 10 minute mute, then a day ban.
+          offend counts how many times someone's done it and picks the right one. every punishment gets an id,
+          so if you banned the wrong guy you just <code>/unoffend</code> it.</p>
 
-  <div class="projects">
-    <!-- Offend -->
-    <article class="project">
-      <a class="shot tiles" href="#licences" aria-label="Offend licences">
-        <div class="shot-inner offend-shot">
-          <div class="menu">
-            <p class="menu-title">griefer42 · player menu</p>
-            <div class="menu-grid">
-              <i style="--c:#d14b3a" title="Punish"></i><i style="--c:#e8c547" title="Warn"></i><i style="--c:#8a6a3d" title="History"></i>
-              <i style="--c:#e8e1c9" title="Notes"></i><i style="--c:#5a9bd8" title="Alts"></i><i style="--c:#7cc45a" title="Unban"></i>
-              <i style="--c:#a26b2c" title="Inventory"></i><i style="--c:#28524a" title="Ender chest"></i><i style="--c:#2a7f6f" title="Teleport"></i>
-              <i style="--c:#7d8b91" title="Modcheck"></i><i style="--c:#9fd4ec" title="Freeze"></i><i style="--c:#6d5a99" title="Follow"></i>
+        <h2>stuff it also does</h2>
+        <ul class="ticks">
+          <li>mutes block simple voice chat too, not only text</li>
+          <li>a modcheck room: freeze someone in a box, talk to them, send them back where they were</li>
+          <li><code>/report</code> and <code>/modcall</code> with a click-to-claim message, plus an inbox</li>
+          <li>vanish, follow (spectate), invsee, ender chest, staff chat</li>
+          <li>x-ray alerts when someone's mining way more diamonds than they should</li>
+          <li>alt detection. it only keeps salted hashes of ips, never the real ip</li>
+          <li>logs to discord if you give it a webhook</li>
+          <li><code>/offend help</code> explains every command, in chat or in a menu</li>
+        </ul>
+
+        <h2 id="offend-prices">how much</h2>
+        <table class="prices">
+          <tr><td>1 month</td><td>£20</td><td></td></tr>
+          <tr><td>2 months</td><td>£30</td><td>so £15 a month</td></tr>
+          <tr class="pick"><td>forever</td><td>£50</td><td>the one most people should get</td></tr>
+        </table>
+        <p>no shop. <a href="#contact" data-go="contact">dm me on discord</a>, pay, and i'll send you a key.
+          you put it in with <code>/offend activate</code> and that's it.</p>
+      </div>
+    </section>
+
+    <!-- kerosene -->
+    <section class="view" data-view="kerosene" aria-labelledby="h-kerosene" hidden>
+      <div class="sheet wide">
+        <h1 id="h-kerosene">kerosene</h1>
+        <p class="sub">a browser extension for <a href="https://octane.wtf" target="_blank" rel="noopener">octane</a>, the 2021–22 roblox revival</p>
+
+        <figure class="shot">
+          <img src="assets/kerosene-demo.png" alt="kerosene's popup next to octane.wtf with kerosene running" loading="lazy">
+          <figcaption>the demo page, running on fake octane data</figcaption>
+        </figure>
+
+        <p>it adds the stuff octane is missing. trades get a <b class="win">WIN</b> / <b class="loss">LOSS</b> / <b>FAIR</b>
+          banner with values for both sides (robux is counted after the 30% fee, because people forget). limiteds show their
+          value and demand. there's a sandbox in the avatar editor where you can try on anything in the catalog,
+          even stuff that isn't for sale, and it tells you how much robux you're short.</p>
+        <p>it also shows what your friends are playing with a join button, lets you mass-unfriend dead accounts,
+          and brings back the 2018 and 2020 site themes.</p>
+        <p>people in the supa games group on octane get a few extras, like custom fonts and price-drop alerts.
+          joining is free.</p>
+        <p>works in chrome, brave, edge, opera, firefox and zen.
+          <a href="https://github.com/supa01/kerosene" target="_blank" rel="noopener">it's on github</a>, free.</p>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="view" data-view="contact" aria-labelledby="h-contact" hidden>
+      <div class="sheet">
+        <h1 id="h-contact">contact</h1>
+        <p>discord is the only place i actually check. dm my alt. my main is in way too many servers so
+          messages there get buried.</p>
+
+        <div class="discord-cards">
+          <article class="dc" data-id="1550231504309719190">
+            <div class="dc-banner"></div>
+            <div class="dc-body">
+              <div class="dc-avatar"><img alt="" hidden><span class="dc-initial">s</span><i class="dc-status" title="offline"></i></div>
+              <div class="dc-role">alt · <b>dm this one</b></div>
+              <h3 class="dc-name">supa</h3>
+              <p class="dc-activity">where i read dms</p>
+              <div class="dc-actions">
+                <a class="dc-open" href="https://discord.com/users/1550231504309719190" target="_blank" rel="noopener">open in discord</a>
+                <button class="dc-copy" type="button" data-copy="1550231504309719190">copy id</button>
+              </div>
             </div>
-          </div>
-          <div class="menu-lines">
-            <p><span class="cf">Banned griefer42 for griefing (7d). ID: #12.</span></p>
-            <p><span class="c8">[</span><span class="c9">REPORT</span> <span class="cf">#7</span><span class="c8">]</span> <span class="cf">dummy</span> <span class="c7">reported</span> <span class="cc">griefer42</span></p>
-            <p><span class="ca">Froze </span><span class="cf">griefer42</span><span class="ca">. Run it again to unfreeze.</span></p>
-          </div>
+          </article>
+          <article class="dc main" data-id="1384242757987471492">
+            <div class="dc-banner"></div>
+            <div class="dc-body">
+              <div class="dc-avatar"><img alt="" hidden><span class="dc-initial">s</span><i class="dc-status" title="offline"></i></div>
+              <div class="dc-role">main</div>
+              <h3 class="dc-name">supa</h3>
+              <p class="dc-activity">add me, but dms here get lost</p>
+              <div class="dc-actions">
+                <a class="dc-open" href="https://discord.com/users/1384242757987471492" target="_blank" rel="noopener">open in discord</a>
+                <button class="dc-copy" type="button" data-copy="1384242757987471492">copy id</button>
+              </div>
+            </div>
+          </article>
         </div>
-      </a>
-      <div class="project-meta">
-        <div>
-          <h3>Offend</h3>
-          <p>Moderation for Minecraft SMP servers. One command opens a menu for any player, presets escalate on their own, and every punishment gets an ID.</p>
-          <ul class="tags"><li class="lead">Paid plugin</li><li>Java · Paper 1.21 · Simple Voice Chat</li></ul>
-        </div>
-        <a class="arrow" href="#licences" aria-label="Offend licences">↗</a>
+
+        <p class="aside">also <a href="https://github.com/supa01" target="_blank" rel="noopener">github.com/supa01</a></p>
       </div>
-    </article>
+    </section>
+  </main>
 
-    <!-- Kerosene -->
-    <article class="project offset">
-      <a class="shot tiles" href="https://github.com/supa01/kerosene" target="_blank" rel="noopener" aria-label="Kerosene on GitHub">
-        <div class="shot-inner">
-          <img src="assets/kerosene-demo.png" alt="Kerosene's toolbar popup with era themes, next to octane.wtf with Kerosene running" loading="lazy">
-        </div>
-      </a>
-      <div class="project-meta">
-        <div>
-          <h3>Kerosene</h3>
-          <p>A browser extension for the Octane Roblox revival: WIN / LOSS trade verdicts, item values, an avatar sandbox, live friends and era themes.</p>
-          <ul class="tags"><li class="lead">Free · open source</li><li>JavaScript · 6 browsers · v0.9.2</li></ul>
-        </div>
-        <a class="arrow" href="https://github.com/supa01/kerosene" target="_blank" rel="noopener" aria-label="Kerosene on GitHub">↗</a>
-      </div>
-    </article>
-  </div>
-</section>
+  <!-- ====================================================== properties -->
+  <aside class="properties" aria-label="properties">
+    <p class="panel-title">Properties — <span id="prop-name">supa</span></p>
+    <dl id="props"></dl>
+  </aside>
 
-<!-- ============================================================ offend licences -->
-<section id="licences" class="wrap section">
-  <div class="section-head">
-    <div>
-      <p class="eyebrow">Offend licences</p>
-      <h2>Run it on your server</h2>
-    </div>
-  </div>
-  <div class="prices">
-    <div class="price">
-      <p class="eyebrow">1 month</p>
-      <p class="amount">£20</p>
-      <p class="sub">Try it on your server.</p>
-    </div>
-    <div class="price">
-      <p class="eyebrow">2 months</p>
-      <p class="amount">£30</p>
-      <p class="sub">Works out at £15 a month.</p>
-    </div>
-    <div class="price best">
-      <div class="tiles" aria-hidden="true"></div>
-      <span class="badge">Best value</span>
-      <p class="eyebrow">Lifetime</p>
-      <p class="amount">£50</p>
-      <p class="sub">Pay once, keep it.</p>
-    </div>
-  </div>
-  <p class="price-note">Licences are sold over Discord. <a href="https://discord.com/users/1550231504309719190" target="_blank" rel="noopener">Message me</a> and you'll get a key for <code>/offend activate</code>.</p>
-
-  <ul class="offend-features">
-    <li><b>Escalating presets</b>A warning, then a mute, then a ban. Offend counts for you.</li>
-    <li><b>Player menu</b>Punish, history, notes, alts, inventory, freeze and teleport in one place.</li>
-    <li><b>Voice chat mutes</b>Muted players are cut off in Simple Voice Chat too.</li>
-    <li><b>Modcheck room</b>Freeze a suspect in a room, then send them back where they were.</li>
-    <li><b>Reports &amp; mod calls</b>Click-to-claim, plus an inbox so nothing gets lost.</li>
-    <li><b>Staff kit</b>Vanish, follow, invsee, staff chat, x-ray alerts and Discord logs.</li>
-  </ul>
-</section>
-
-<!-- ============================================================ why -->
-<section id="why" class="wrap section">
-  <p class="eyebrow">Why work with me</p>
-  <h2 class="why-title">Things I care about<br>in everything I ship</h2>
-
-  <div class="bento">
-    <div class="card tall">
-      <div class="art art-code" aria-hidden="true">
-        <span class="key big">&lt;/&gt;</span><span class="key">lua</span><span class="key">java</span><span class="key">js</span><span class="key">{ }</span><span class="key">01</span>
-      </div>
-      <h3>Luau since 2022</h3>
-      <p>I started in Roblox Studio at ten. The habits I picked up scripting there carry into everything I write in Java and JavaScript.</p>
-    </div>
-    <div class="card">
-      <div class="art art-wave" aria-hidden="true">
-        <svg viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 30 Q 20 5 40 30 T 80 30 T 120 30 T 160 30 Q 175 0 190 30 T 220 30 Q 235 55 250 30 T 290 30 T 330 30 T 370 30 T 400 30"/></svg>
-      </div>
-      <h3>Menus, not manuals</h3>
-      <p>Staff shouldn't need a wiki. Offend puts every action one click away, with help built in.</p>
-    </div>
-    <div class="card">
-      <div class="art art-chest" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <h3>Built for the people using it</h3>
-      <p>Server staff and Octane traders get the small details: IDs, undo, alerts, and nothing in their way.</p>
-    </div>
-    <div class="card tall">
-      <div class="art art-globe" aria-hidden="true"></div>
-      <h3>Private by default</h3>
-      <p>Offend stores salted IP hashes, never raw IPs. Kerosene's stats are opt-in, and turning them off deletes what was sent.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================ path -->
-<section id="path" class="wrap section">
-  <div class="center-head">
-    <p class="eyebrow">Experience</p>
-    <h2>How I got here</h2>
-  </div>
-  <div class="path">
-    <div class="path-art tiles" aria-hidden="true">
-      <div class="path-big"><span>10</span><small>the age I opened<br>Roblox Studio</small></div>
-    </div>
-    <ol class="path-list">
-      <li>
-        <p class="eyebrow">2022</p>
-        <h3>Roblox Studio, age 10</h3>
-        <p>Opened Studio for the first time and started making things. That's where all of this began.</p>
-      </li>
-      <li>
-        <p class="eyebrow">Luau</p>
-        <h3>Learning to script</h3>
-        <p>Luau became my first real language. Most of how I think about code started here.</p>
-      </li>
-      <li>
-        <p class="eyebrow">Plugins</p>
-        <h3>Tools other people install</h3>
-        <p>That led to the plugin journey: Java and Minecraft's Paper API, and building things for other people's servers.</p>
-      </li>
-      <li>
-        <p class="eyebrow">Now</p>
-        <h3>Offend 4.1 &amp; Kerosene 0.9</h3>
-        <p>A paid moderation plugin for Minecraft servers, and a free browser extension for the Octane Roblox revival.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============================================================ contact -->
-<section id="contact" class="wrap section">
-  <div class="cta">
-    <div class="tiles" aria-hidden="true"></div>
-    <h2>Let's build something.</h2>
-    <p>Discord is the fastest way to reach me, for Offend licences or anything else.</p>
-    <a class="pill white" href="https://discord.com/users/1550231504309719190" target="_blank" rel="noopener">Message me on Discord</a>
-  </div>
-
-  <div class="discord-cards">
-    <article class="dc" data-id="1550231504309719190">
-      <div class="dc-banner"></div>
-      <div class="dc-body">
-        <div class="dc-avatar"><img alt="" hidden><span class="dc-initial">s</span><i class="dc-status" title="offline"></i></div>
-        <div class="dc-role">alt · <b>DM me here</b></div>
-        <h3 class="dc-name">supa</h3>
-        <p class="dc-activity">My main is in too many servers, so this is where I actually read DMs.</p>
-        <div class="dc-actions">
-          <a class="dc-open" href="https://discord.com/users/1550231504309719190" target="_blank" rel="noopener">Open in Discord</a>
-          <button class="dc-copy" type="button" data-copy="1550231504309719190">Copy ID</button>
-        </div>
-      </div>
-    </article>
-    <article class="dc main" data-id="1384242757987471492">
-      <div class="dc-banner"></div>
-      <div class="dc-body">
-        <div class="dc-avatar"><img alt="" hidden><span class="dc-initial">s</span><i class="dc-status" title="offline"></i></div>
-        <div class="dc-role">main</div>
-        <h3 class="dc-name">supa</h3>
-        <p class="dc-activity">My main account. Add me here too, but DMs to the alt get answered faster.</p>
-        <div class="dc-actions">
-          <a class="dc-open" href="https://discord.com/users/1384242757987471492" target="_blank" rel="noopener">Open in Discord</a>
-          <button class="dc-copy" type="button" data-copy="1384242757987471492">Copy ID</button>
-        </div>
-      </div>
-    </article>
-  </div>
-</section>
-
-</main>
-
-<!-- ============================================================ footer -->
-<footer class="footer">
-  <div class="wrap">
-    <p class="footer-name">supa</p>
-    <div class="footer-row">
-      <nav><a href="#work">Projects</a><a href="#licences">Licences</a><a href="#why">Why me</a><a href="#path">Path</a></nav>
-      <nav class="socials">
-        <a href="https://github.com/supa01" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://discord.com/users/1550231504309719190" target="_blank" rel="noopener">Discord</a>
-      </nav>
-    </div>
-    <div class="footer-row small">
-      <span>© <span id="year">2026</span> supa01</span>
-      <span>Hosted on GitHub Pages</span>
-    </div>
-  </div>
-  <p class="giant" aria-hidden="true">SUPA01</p>
-</footer>
+  <!-- ====================================================== output -->
+  <section class="output" aria-label="output">
+    <p class="panel-title">Output</p>
+    <ol id="log"></ol>
+  </section>
+</div>
 
 <script src="main.js"></script>
 </body>
